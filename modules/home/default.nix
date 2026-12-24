@@ -10,6 +10,7 @@
     ./gpg-agent
     #./i3
     ./mynix
+    ./neovim
     ./noise
     ./password-management
     ./pdfs

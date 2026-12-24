@@ -1,0 +1,29 @@
+" Managed by home-manager: modules/home/neovim/vimrc
+
+" Display
+set number
+set relativenumber
+set cursorline
+set scrolloff=5
+
+" Indentation
+set expandtab
+set shiftwidth=2
+set softtabstop=2
+
+" Search
+set ignorecase
+set smartcase
+
+" Behaviour
+set clipboard=unnamedplus
+set undofile
+set splitright
+set splitbelow
+
+" Leave insert mode with jk or kj
+inoremap jk <Esc>
+inoremap kj <Esc>
+
+" Clear search highlighting
+nnoremap <silent> <Esc> :nohlsearch<CR>

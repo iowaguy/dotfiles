@@ -33,7 +33,6 @@ let
     karere                        # Whatsapp for Linux
     mosh                          # A connectionless ssh replacement
     mtr                           # MyTraceroute. A nice network debugging tool
-    neovim
     obsidian                      # Notes
     pavucontrol                   # pulseaudio volume control
     paprefs                       # pulseaudio preferences
